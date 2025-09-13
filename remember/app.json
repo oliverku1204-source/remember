@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "remember",
+    "slug": "remember",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.example.remember"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "fde1abc2-950c-4a42-b8c5-2b2a28d78b7d"
+      }
+    }
+  }
+}
